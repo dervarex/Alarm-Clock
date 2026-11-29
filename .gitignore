@@ -1,0 +1,20 @@
+# WiFi password that I do  not want to leak
+firmware/include/secrets.h
+
+# PlatformIO
+.pio/
+.vscode/
+
+# LibrePCB
+.autosave/
+.backup/
+*.user.lp
+.lock
+output/
+
+# os and editors if anyone opens this on windows (which generates some temp files)
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.tmp
