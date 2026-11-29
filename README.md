@@ -13,3 +13,6 @@ I didn't versionize it at first because it seemed stupid to versionize a PCB pro
 ## Opening the Project
 The LibrePCB Project is in display-board/ as .lpp and .lp files, use that if you want to see the PCB.
 Firmware and enclosure digit are in firmware/ and enclosure/
+
+## Bill of Materials
+See [BOM.md](./BOM.md)
