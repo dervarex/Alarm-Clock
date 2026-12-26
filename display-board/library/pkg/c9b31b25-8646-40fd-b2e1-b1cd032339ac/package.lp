@@ -14,10 +14,12 @@
  (pad 94ac0c5b-0ff6-47b8-9416-1041294a18a0 (name "2"))
  (pad 7ea814c1-9195-4343-9530-080f407091a3 (name "3"))
  (pad 7e8ef24a-6597-422c-9c89-6aea68f78350 (name "4"))
+ (3d_model 70642417-7914-431a-8210-b2d6f2b78895 (name "XL-5050RGBC-WS2812B"))
  (footprint c8b13d7e-0e12-4efa-9548-e571b0d534fa
   (name "default")
   (description "")
-  (3d_position 0.0 0.0 0.0) (3d_rotation 0.0 0.0 0.0)
+  (3d_position 0.0 0.0 0.84) (3d_rotation 0.0 0.0 0.0)
+  (3d_model 70642417-7914-431a-8210-b2d6f2b78895)
   (pad 891f8620-7da5-4a82-90a0-3ace31ff8739 (side top) (shape roundrect)
    (position -2.45 1.6) (rotation 0.0) (size 1.5 1.0) (radius 0.0)
    (stop_mask auto) (solder_paste auto) (clearance 0.0) (function standard)

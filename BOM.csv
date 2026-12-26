@@ -1,0 +1,20 @@
+Item,Description,Designators,Qty,Manufacturer Part,LCSC,Total Price (USD),Total Price (EUR),Purchase Link,Notes
+WS2812B 5050 RGB LED,"XL-5050RGBC-2812B, the 4 digits + colon",LED1-LED30,30,XL-5050RGBC-2812B,C2843785,3.50,3.27,https://www.lcsc.com/product-detail/C2843785.html,assembled by JLCPCB; price for 2 assembled boards
+Level shifter,"SN74AHCT1G125DBVR, 3.3V ESP32 data -> 5V LEDs",U1,1,SN74AHCT1G125DBVR,C7484,0.59,0.55,https://www.lcsc.com/product-detail/C7484.html,assembled by JLCPCB; price for 2 assembled boards
+Capacitor 100nF 0603,decoupling next to every LED and U1,"C2, C101-C130",31,CC0603KRX7R9BB104,C14663,0.37,0.35,https://www.lcsc.com/product-detail/C14663.html,assembled by JLCPCB; price for 2 assembled boards
+Capacitor 22uF 0805,bulk capacitor on the 5V input,C1,1,CL21A226MAQNNNE,C45783,0.55,0.51,https://www.lcsc.com/product-detail/C45783.html,assembled by JLCPCB; price for 2 assembled boards
+Resistor 10k 0603,pull-down on the data line,R1,1,0603WAF1002T5E,C25804,0.03,0.03,https://www.lcsc.com/product-detail/C25804.html,assembled by JLCPCB; price for 2 assembled boards
+Resistor 100R 0603,series resistor on the data line,R2,1,0603WAF1000T5E,C22775,0.03,0.03,https://www.lcsc.com/product-detail/C22775.html,assembled by JLCPCB; price for 2 assembled boards
+Pin header 1x3 2.54mm,"input J1 (DIN, GND, 5V) and output J2 (DOUT, GND, 5V), hand soldered","J1, J2",2,,,0.20,0.19,https://www.aliexpress.com/w/wholesale-2.54mm-pin-header.html,already owned; estimated price
+PCB,"5 pcs, 2 layers, 148 x 56 mm, LeadFree HASL",,1,,,10.30,9.63,https://jlcpcb.com,JLCPCB quote
+PCBA setup,Standard PCBA (economic does not support 5050 WS2812B),,1,,,25.75,24.08,https://jlcpcb.com,JLCPCB quote
+Stencil,,,1,,,8.27,7.73,https://jlcpcb.com,JLCPCB quote
+Feeder loading fee,,,1,,,9.30,8.70,https://jlcpcb.com,JLCPCB quote
+SMT assembly,"placement, check and packaging",,1,,,1.85,1.73,https://jlcpcb.com,JLCPCB quote
+ESP32-WROOM-32D devkit,microcontroller,,1,,,5.00,4.68,https://www.aliexpress.com/w/wholesale-esp32-wroom-32d-devkit.html,already owned; estimated price
+Push button 6x6mm,"snooze, alarm off, light",,3,,,0.30,0.28,https://www.aliexpress.com/w/wholesale-6x6-tactile-push-button.html,already owned; estimated price
+Piezo buzzer,alarm sound (stand-in for the speaker),,1,,,0.50,0.47,https://www.aliexpress.com/w/wholesale-passive-piezo-buzzer.html,already owned; estimated price
+5mm LED + resistor,sunrise light (stand-in for the RGBW strip),,1,,,0.10,0.09,https://www.aliexpress.com/w/wholesale-5mm-led-assortment.html,already owned; estimated price
+Breadboard + jumper wires,prototype wiring,,1,,,5.00,4.68,https://www.aliexpress.com/w/wholesale-breadboard-jumper-wire-kit.html,already owned; estimated price
+3D printed test digit,"mask, diffuser plate and plugs, ~46 g of filament",,1,,,1.00,0.94,https://www.aliexpress.com/w/wholesale-pla-filament-1kg.html,printed myself; ~46 g at ~$20/kg
+TOTAL,,,,,,72.64,67.94,,USD->EUR at ECB rate 1.0695 (2026-12-24)
